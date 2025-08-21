@@ -66,12 +66,10 @@ There are two main Python files:
 - **Circularity Threshold**: Filters out contours (connected groups of white pixels) with low circularity.  
   _Circularity = 4π × Area / (Perimeter²)._
 
-- **Plane**: Determines which plane you are viewing the image from.
-  _0: XY plane_
-
-  _1: XZ plane_
-
-  _2: YZ plane_
+- **Plane**: Determines which plane you are viewing the image from.  
+  _0: XY plane_  
+  _1: XZ plane_  
+  _2: YZ plane_  
 
 #### Tuning Tips
 
