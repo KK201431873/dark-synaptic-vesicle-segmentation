@@ -1,0 +1,8 @@
+tk
+opencv-python
+numpy
+matplotlib
+scipy
+mrcfile
+Pillow
+tifffile
