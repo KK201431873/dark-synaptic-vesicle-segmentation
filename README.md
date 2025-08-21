@@ -21,6 +21,11 @@ Python programs for automating the segmentation of darker-colored synaptic vesic
     pip install -r requirements.txt
     ```
 
+   If on newer versions, use:
+    ```bash
+    py -m pip install -r requirements.txt
+    ```
+
 ---
 
 ## How to Use
@@ -36,6 +41,11 @@ There are two main Python files:
 
     ```bash
     python vesicles_tuner.py
+    ```
+
+   If on newer versions, use:
+    ```bash
+    py vesicles_tuner.py
     ```
 
 2. Select the MRC file you want to tune the algorithm to.
@@ -56,9 +66,11 @@ There are two main Python files:
 - **Circularity Threshold**: Filters out contours (connected groups of white pixels) with low circularity.  
   _Circularity = 4π × Area / (Perimeter²)._
 
-- **Plane**: Determines which plane you are viewing the image from 
+- **Plane**: Determines which plane you are viewing the image from.
   _0: XY plane_
+
   _1: XZ plane_
+
   _2: YZ plane_
 
 #### Tuning Tips
@@ -79,6 +91,11 @@ There are two main Python files:
 
     ```bash
     python vesicles_zstack_processor.py
+    ```
+
+   If on newer versions, use:
+    ```bash
+    py vesicles_zstack_processor.py
     ```
 
 2. A GUI will appear with four buttons and a logs textbox.
